@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Safe or Scam! Can you tell?</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="screen active" id="start">
+    <h1>Safe or <span class="scam">Scam!</span></h1>
+    <p class="sub">Can you tell? Check the evidence, then make the call.</p>
+    <input id="name" type="text" placeholder="Enter your name" maxlength="30" autocomplete="off">
+    <button class="primary" id="go">Start</button>
+</section>
+
+<section class="screen" id="quiz">
+    <div class="top"><span id="who"></span><span id="count"></span></div>
+    <div class="bar"><i id="prog"></i></div>
+    <p class="ctx" id="ctx"></p>
+    <div class="mock" id="mock"></div>
+    <div class="choices">
+        <button class="btn-scam" id="bScam">Phishing</button>
+        <button class="btn-safe" id="bSafe">Safe</button>
+    </div>
+    <div class="fb" id="fb">
+        <div class="verdict"><span class="stamp" id="stamp"></span><span id="vtext"></span></div>
+        <div class="cl"><h3>Clues to look for</h3><ul id="clues"></ul></div>
+        <div class="ex" id="expl"></div>
+        <button class="primary nx" id="next">Next</button>
+    </div>
+</section>
+
+<section class="screen" id="end">
+    <p class="big" id="final"></p>
+    <p class="rank" id="rank"></p>
+    <p class="sub" id="msg"></p>
+    <div class="missed" id="missed"></div>
+    <button class="primary" id="again">Play again</button>
+</section>
+
+<script src="scenarios.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
