@@ -1,0 +1,10 @@
+flowchart TB
+  A([Start page]) -->|Enter nickname| B[How to play]
+  B --> C[SpotMail inbox]
+  C -->|Open any email| D[Information view<br/>sender details, link check]
+  D -->|Phishing or Legit| E[Explanation view<br/>highlights, arrows, notes]
+  E -->|Next email| D
+  E -->|Back to inbox| C
+  E -->|All 10 answered| F[Results]
+  F -->|Copy my result| G[(Google Form survey)]
+  F -->|Play again| C

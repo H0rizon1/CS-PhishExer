@@ -1,0 +1,9 @@
+flowchart TB
+  subgraph Browser [Player's browser, no server needed]
+    S[scenarios.js<br/>scenario content] --> J[script.js<br/>game logic and screens]
+    H[index.html<br/>page structure] --> J
+    C[style.css<br/>SpotMail look] --> H
+    J <--> SS[(sessionStorage<br/>progress in this tab)]
+  end
+  GH[GitHub Pages<br/>static hosting] -->|about 63 KB| Browser
+  J -->|copied text| GF[(Google Form)]
