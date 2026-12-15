@@ -1,0 +1,17 @@
+flowchart TB
+  S([Start page<br/>the player's nickname becomes the character's name]) --> C1
+  C1[Chapter 1, Monday morning<br/>SpotMail inbox: 10 emails<br/>Email phase, built] --> C2
+  C2[Chapter 2, Tuesday commute<br/>Phone texts: 5 messages<br/>SMS phase, planned] --> C3
+  C3[Chapter 3, Wednesday free period<br/>Connectly feed and chats: 5 messages<br/>Social media phase, planned] --> C4
+  C4[Chapter 4, Thursday enrollment<br/>Laptop browser: 5 pages<br/>Websites phase, planned] --> E
+  E([Ending<br/>score, result to copy, survey])
+  C1 -.-> K
+  subgraph Scene [Every scene in a chapter]
+    K[Read what the character knows] --> I[Inspect the message]
+    I --> D{Phishing or legit?}
+    D --> X[Explanation with highlights]
+  end
+  style C1 fill:#def3e2,stroke:#146c2e
+  style C2 fill:#f6f8fa,stroke:#57606a
+  style C3 fill:#f6f8fa,stroke:#57606a
+  style C4 fill:#f6f8fa,stroke:#57606a
